@@ -1,7 +1,7 @@
 # Written by Penne's release workflow. Do not edit.
 cask "penne" do
-  version "0.2.0"
-  sha256 "6ecc78996256574d4cb95e00fd095e6691ffd30a73d3886823b2bfdd311a65c4"
+  version "0.2.1"
+  sha256 "59695981f0cd45be3abdb100d10fac28db8b04202ea74734e0eaf180ef3a2315"
 
   url "https://github.com/lunguini/penne/releases/download/v#{version}/Penne-#{version}.zip"
   name "Penne"
