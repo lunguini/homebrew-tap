@@ -2,8 +2,8 @@
 class PenneCli < Formula
   desc "Review-first IDE for working with coding agents, without /Applications"
   homepage "https://github.com/lunguini/penne"
-  url "https://github.com/lunguini/penne/releases/download/v0.2.1/Penne-0.2.1.zip"
-  sha256 "59695981f0cd45be3abdb100d10fac28db8b04202ea74734e0eaf180ef3a2315"
+  url "https://github.com/lunguini/penne/releases/download/v0.3.1/Penne-0.3.1.zip"
+  sha256 "5782e6ee8f612d8a15d889378c443f90a7952de13ad182e618793d7f505eb820"
   license "MIT"
 
   depends_on :macos
