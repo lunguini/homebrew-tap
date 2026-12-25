@@ -1,6 +1,6 @@
 cask "rum" do
-	version "2.0.0-beta.4"
-	sha256 "a04b387c2abccdf969a855579deeb70b8d81b58256ef2e28397f5ea182ea56a4"
+	version "2.0.0-beta.5"
+	sha256 "1dcf66b877eadd945c4edb8634d6b38d2416647eee912a872142dd3c5bfde88c"
 
 	url "https://github.com/lunguini/rum/releases/download/v#{version}/Rum.zip"
 	name "Rum"
